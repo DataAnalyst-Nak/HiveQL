@@ -1,0 +1,12 @@
++ Exercise 1: Upload datasets into HDFS and create DB objects
+- Create a directory in HDF with your name
+- Import all these dataset to directory of your name 
+- Create database Movie in hive
+- Create all tables and load data into the database
+
++ Exercise 2: Write HiveQL Script to query data from HDFS
+- Find all film name, their release year, and total num_votes
+- Find all film name, join their actor name separate by comma
+- Find countries that have produced more than 50 films.
+- Find actors who have appeared in more than 3 films
+- Find top 3 actor who have filmed highest number
